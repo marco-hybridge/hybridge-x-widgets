@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>El método científico paso a paso · Hybridge X</title>
+
+  <meta name="description" content="Recorre los seis pasos del método científico de forma interactiva y descubre cómo una pregunta se convierte en conocimiento confiable.">
+  <link rel="canonical" href="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/metodo-cientifico/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hybridge X">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="El método científico paso a paso">
+  <meta property="og:description" content="Seis pasos, una forma ordenada de investigar, con el ejemplo de la migración de las aves.">
+  <meta property="og:url" content="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/metodo-cientifico/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="El método científico paso a paso">
+  <meta name="twitter:description" content="Seis pasos, una forma ordenada de investigar, con el ejemplo de la migración de las aves.">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../../styles/tokens.css">
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/components.css">
+  <link rel="stylesheet" href="widget.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- Navegación: la genera script.js -->
+  <nav class="mc-nav" id="mcNav" aria-label="Pasos del método científico"></nav>
+
+  <main class="mc-deck" id="mcDeck">
+
+    <!-- INICIO -->
+    <section class="mc-slide mc-cover" data-name="Inicio" data-icon="⌂">
+      <svg class="mc-cover-sky" id="coverSky" viewBox="0 0 700 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <div class="mc-cover-content">
+        <p class="mc-brand"><hybridge-logo fill="#FFFFFF" width="120px"></hybridge-logo><span class="hb-overline">Equipo Hybridge</span></p>
+        <h1 class="mc-title mc-title--xl">El método científico paso a paso</h1>
+        <p class="mc-sub">Haz clic para recorrer cada paso y descubre cómo una pregunta se convierte en conocimiento confiable.</p>
+        <div class="mc-balls" id="coverBalls"></div>
+        <button type="button" class="hb-btn hb-btn-primary" id="mcStart">Comenzar →</button>
+      </div>
+    </section>
+
+    <!-- RUTA COMPLETA -->
+    <section class="mc-slide" data-name="La ruta" data-icon="☰">
+      <span class="hb-overline">La ruta completa</span>
+      <h2 class="mc-title">Seis pasos, una forma ordenada de investigar</h2>
+      <p class="mc-sub mc-sub--sm">Toca un paso para explorarlo.</p>
+      <div class="mc-route" id="mcRoute"></div>
+    </section>
+
+    <!-- PASOS 1 A 6: los inserta script.js a partir de STEPS -->
+
+    <!-- SE REPITE -->
+    <section class="mc-slide mc-again" data-name="Se repite" data-icon="↻" id="mcAgain">
+      <span class="hb-overline">Recuerda</span>
+      <h2 class="mc-title">El método se repite hasta tener respuestas confiables</h2>
+      <p class="mc-lead">Si los datos no apoyan la hipótesis, no pasa nada: la ajustamos y volvemos a experimentar. Así la ciencia corrige errores y avanza.</p>
+
+      <div class="mc-loop">
+        <div class="mc-loop-row">
+          <div class="mc-pill" data-k="3">3 Hipótesis</div>
+          <span class="mc-arrow" aria-hidden="true">→</span>
+          <div class="mc-pill" data-k="4">4 Experimentación</div>
+          <span class="mc-arrow" aria-hidden="true">→</span>
+          <div class="mc-pill" data-k="5">5 Análisis</div>
+        </div>
+        <div class="mc-loop-back" id="loopBack" aria-hidden="true"><span>↺ ajustamos y repetimos</span></div>
+        <p class="mc-loop-msg" id="loopMsg" aria-live="polite"></p>
+        <button type="button" class="hb-btn mc-loop-go" id="loopGo"></button>
+      </div>
+
+      <p class="mc-lead mc-lead--strong">Y cuando la hipótesis se confirma, llegamos a la conclusión y compartimos lo que aprendimos.</p>
+    </section>
+
+  </main>
+
+  <!-- Controles inferiores -->
+  <div class="mc-controls">
+    <button type="button" class="hb-btn hb-btn-ghost" id="mcPrev" aria-label="Anterior">←<span class="mc-lbl"> Anterior</span></button>
+    <span class="mc-count" id="mcCount"></span>
+    <button type="button" class="hb-btn hb-btn-primary" id="mcNext"></button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="../../scripts/hybridge-logo.js"></script>
+</body>
+</html>
