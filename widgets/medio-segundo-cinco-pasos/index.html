@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Medio segundo, cinco pasos · Hybridge X</title>
+
+  <meta name="description" content="Sé la señal: acepta un reto de reflejos y luego haz avanzar paso a paso lo que pasa dentro de tu celular cuando tomas una foto.">
+  <link rel="canonical" href="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/medio-segundo-cinco-pasos/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hybridge X">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Medio segundo, cinco pasos">
+  <meta property="og:description" content="Sé la señal: sigue lo que pasa dentro de tu celular cuando tomas una foto.">
+  <meta property="og:url" content="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/medio-segundo-cinco-pasos/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Medio segundo, cinco pasos">
+  <meta name="twitter:description" content="Sé la señal: sigue lo que pasa dentro de tu celular cuando tomas una foto.">
+
+  <link rel="stylesheet" href="../../styles/tokens.css">
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/components.css">
+  <link rel="stylesheet" href="widget.css">
+</head>
+<body>
+
+<main class="wrap ms-app" id="msApp" data-phase="0">
+
+  <header class="ms-head">
+    <h1 class="ms-title">Medio segundo, cinco pasos</h1>
+    <p class="ms-sub">Para ver cómo colaboran, sigue lo que pasa cuando tomas una foto.</p>
+  </header>
+
+  <!-- Circuito: script.js dibuja las 6 piezas -->
+  <div class="ms-circuit" id="msCircuit" role="group" aria-label="Recorrido de la señal">
+    <div class="ms-track"><i class="ms-fill"></i><i class="ms-spark"></i></div>
+  </div>
+
+  <div class="ms-card">
+
+    <!-- FASE 0 · Reto de reflejos -->
+    <section class="ms-sec" id="msP0" data-s="idle">
+      <div class="ms-view" id="msView" aria-hidden="true">
+        <span class="ms-emoji">😄</span>
+        <span class="ms-ya">¡YA!</span>
+      </div>
+      <p class="ms-prompt" id="msPrompt" aria-live="polite">Reto: toca el obturador en cuanto aparezca <b>¡YA!</b></p>
+      <div class="ms-race" id="msRace" hidden></div>
+      <div class="ms-btns">
+        <button type="button" class="hb-btn hb-btn-primary" id="msBtn">🎯 Aceptar el reto</button>
+        <button type="button" class="hb-btn hb-btn-ghost" id="msToSlow">Saltar el reto ➜</button>
+      </div>
+    </section>
+
+    <!-- FASE 1 · La señal avanza -->
+    <section class="ms-sec" id="msP1">
+      <div class="ms-cap" id="msCap" aria-live="polite"></div>
+      <div class="ms-btns">
+        <button type="button" class="hb-btn hb-btn-primary" id="msNext">👆 Tocar la pantalla</button>
+      </div>
+    </section>
+
+    <!-- FASE 2 · La foto -->
+    <section class="ms-sec" id="msP2">
+      <div class="ms-end">
+        <div class="ms-polaroid" aria-hidden="true"><div class="ms-polpic">😑</div></div>
+        <div class="ms-endtxt">
+          <p class="ms-closing">Todo eso para que salgas con los ojos cerrados.</p>
+          <p class="ms-time">⏱ 0.50 s</p>
+        </div>
+      </div>
+      <div class="ms-btns">
+        <button type="button" class="hb-btn hb-btn-primary" id="msAgain">🔁 Otra vez, en cámara lenta</button>
+        <button type="button" class="hb-btn hb-btn-ghost" id="msReto">🎯 Repetir el reto</button>
+      </div>
+    </section>
+
+  </div>
+
+  <ol class="ms-stamps" id="msStamps" aria-label="Pasos completados"></ol>
+  <div class="ms-flash" id="msFlash" aria-hidden="true"></div>
+  <div class="ms-fx" id="msFx" aria-hidden="true"></div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
