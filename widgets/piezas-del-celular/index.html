@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Las piezas de tu celular · Hybridge X</title>
+
+  <meta name="description" content="Usa un celular simulado, haz que falle cada pieza y descubre qué se nota: procesador, memoria RAM, almacenamiento y batería.">
+  <link rel="canonical" href="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/piezas-del-celular/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hybridge X">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Las piezas de tu celular">
+  <meta property="og:description" content="Haz que falle cada pieza de un celular simulado y descubre qué se nota.">
+  <meta property="og:url" content="https://marco-hybridge.github.io/hybridge-x-widgets/widgets/piezas-del-celular/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Las piezas de tu celular">
+  <meta name="twitter:description" content="Haz que falle cada pieza de un celular simulado y descubre qué se nota.">
+
+  <link rel="stylesheet" href="../../styles/tokens.css">
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/components.css">
+  <link rel="stylesheet" href="widget.css">
+</head>
+<body>
+
+<main class="wrap pc-app">
+
+  <header class="pc-head">
+    <h1 class="pc-title">¿Qué pasa si falla?</h1>
+    <p class="pc-sub">Elige una pieza, usa el celular y luego haz que falle.</p>
+  </header>
+
+  <!-- Celular simulado: script.js dibuja el interior y cada pantalla -->
+  <div class="pc-phone">
+    <div class="pc-screen" id="pcScreen"></div>
+  </div>
+
+  <div class="pc-pieces" id="pcPieces" role="group" aria-label="Piezas del celular"></div>
+
+  <section class="pc-panel" id="pcPanel" aria-live="polite"></section>
+
+  <div class="pc-tools">
+    <button type="button" class="hb-btn hb-btn-ghost" id="pcInside">Ver por dentro</button>
+    <button type="button" class="hb-btn hb-btn-ghost" id="pcSummary">Ver las 4 juntas</button>
+  </div>
+
+  <!-- Resumen: las cuatro piezas con el texto completo -->
+  <div class="pc-sheet" id="pcSheet" role="dialog" aria-modal="true" aria-labelledby="pcSheetTitle" hidden>
+    <div class="pc-sheet-top">
+      <h2 class="pc-title" id="pcSheetTitle">Las 4 piezas</h2>
+      <button type="button" class="hb-btn hb-btn-primary" id="pcClose">Cerrar</button>
+    </div>
+    <div class="pc-rows" id="pcRows"></div>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
